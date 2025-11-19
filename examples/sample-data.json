@@ -1,0 +1,25 @@
+{
+  "testName": "Homepage CTA Button Test",
+  "startDate": "2025-11-01",
+  "endDate": "2025-11-15",
+  "variants": [
+    {
+      "variant": "Control (Blue Button)",
+      "conversions": 450,
+      "totalVisitors": 10000,
+      "revenue": 22500
+    },
+    {
+      "variant": "Variant A (Green Button)",
+      "conversions": 520,
+      "totalVisitors": 10000,
+      "revenue": 27040
+    },
+    {
+      "variant": "Variant B (Red Button)",
+      "conversions": 480,
+      "totalVisitors": 10000,
+      "revenue": 24960
+    }
+  ]
+}
